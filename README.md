@@ -31,7 +31,7 @@ Master’s student in **Electrical and Microsystems Engineering at OTH Regensbur
 | **Measurement** | Oscilloscope, multimeter, power-supply measurements, signal measurements, hardware troubleshooting |
 | **Engineering Tools** | Git, GitHub, GitHub Actions, MATLAB, Simulink, Microsoft Excel, PowerPoint, Word |
 
-## Master's Thesis — Ongoing
+## Master's Thesis
 
 ### Evaluation of AI Tools for Engineering Analysis of Substation Measurement Data in Low-Voltage Distribution Networks
 
